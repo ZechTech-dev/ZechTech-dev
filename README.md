@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Jer 👋</h1>
+<h1 align="center">Hi, I'm Jer!</h1>
 
 <p align="center"><i>Full stack developer · 3rd-year BSIT student at CLSU · San Jose City, Nueva Ecija</i></p>
 
