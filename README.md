@@ -8,13 +8,23 @@
 
 ---
 
-I'm Jer Zechariah Madriaga, and I build websites and web apps, from the pages you click to the database behind them. I mostly work with PHP, Laravel, React, and MySQL, with a bit of Java on the side. So far that has meant a health records system for a barangay, an employee management system, and a room locator so first-year students stop getting lost in our building. Somehow I keep ending up as the project leader in group work, so I've gotten pretty good at herding teammates and deadlines.
+I'm **Jer Zechariah Madriaga**, a Full-Stack Developer who enjoys building websites and web applications, from the interfaces people interact with to the systems and databases powering them.
 
-When I'm not coding, I deliver food orders part-time around my city and write sports articles for my college's publication, The Mechanics. Between class, work, and deadlines, I've learned how to get things done even when the schedule is full.
+My primary stack includes **PHP, Laravel, React, and MySQL**, with experience in Java and other web technologies. I've worked on projects ranging from a barangay health information management system and an employee management system to a room locator designed to help first-year students navigate our campus.
 
-Right now I'm looking for a web development internship where I can learn from a real team and build things people actually use. If that sounds like your team, say hi! 😄
+I've also found myself taking the lead in most of my group projects, which has helped me develop skills in team coordination, problem-solving, and managing deadlines.
+
+Outside development, I work part-time as a food delivery rider and write sports articles for my college publication, *The Mechanics*. Balancing academics, work, and extracurricular responsibilities has taught me to stay adaptable, manage my time, and follow through on commitments.
+
+I'm currently looking for a **Web Development Internship** where I can contribute to real projects, learn from experienced developers, and grow as part of a development team.
+
+Always open to connecting and learning from others. Feel free to say hello!
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jer-zechariah-madriaga-553742421/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:mjerzechariah@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/jer-zechariah-madriaga-553742421/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mjerzechariah@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
