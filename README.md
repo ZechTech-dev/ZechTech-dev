@@ -3,7 +3,7 @@
 <p align="center"><i>Full stack developer · 3rd-year BSIT student at CLSU · San Jose City, Nueva Ecija</i></p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,js,react,java,html,css,mysql,git,github&perline=10" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=php,python,laravel,js,react,java,html,css,mysql,git,github&perline=10" alt="Tech stack" />
 </p>
 
 ---
